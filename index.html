@@ -551,6 +551,15 @@ footer {
     --chat--toggle--hover--background: #146fa8;
     --chat--header--background: #0f1b2d;
     --chat--header--color: #ffffff;
+    /* bigger window, compact header: more room for the conversation */
+    --chat--window--width: 440px;
+    --chat--window--height: min(680px, calc(100vh - 120px));
+    --chat--header--padding: 14px 18px;
+    --chat--heading--font-size: 1.25rem;
+    --chat--subtitle--font-size: 0.85rem;
+    --chat--subtitle--line-height: 1.4;
+    --chat--message--font-size: 0.95rem;
+    --chat--message-line-height: 1.5;
   }
   #assistant-offline {
     position: fixed; right: 20px; bottom: 20px; z-index: 9999; display: none;
