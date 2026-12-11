@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Semret Gebru — Software Developer & QA</title>
+<title>Semret Gebru — GoHighLevel, n8n &amp; AI Automation</title>
+<meta name="description" content="Semret Gebru builds GoHighLevel workflows, n8n and Make automations, and AI assistants for chat, email and phone that follow up with leads for you.">
 <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -70,6 +71,7 @@ nav {
   line-height: 1.0;
   letter-spacing: -0.02em;
 }
+.hero-role { margin-top: 1.25rem; font-size: 15px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
 .hero-title em { font-style: italic; color: var(--accent); }
 .hero-right { display: flex; flex-direction: column; justify-content: flex-end; gap: 1.75rem; }
 .hero-desc { font-size: 15px; color: var(--muted); line-height: 1.85; }
@@ -85,6 +87,22 @@ nav {
   text-decoration: none; margin-bottom: 3px; transition: color 0.2s;
 }
 .hero-contact a:hover { color: var(--accent); }
+
+/* UPWORK BUTTONS */
+.btn-upwork {
+  display: inline-block; font-size: 14px; font-weight: 500;
+  background: var(--accent); color: #0e0e0e !important;
+  padding: 12px 22px; border-radius: 100px; text-decoration: none;
+  transition: opacity 0.2s;
+}
+.btn-upwork:hover { opacity: 0.85; }
+.hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 1.25rem; }
+.hero-cta .link-plain { font-size: 13px; color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--border); }
+.hero-cta .link-plain:hover { color: var(--text); }
+.nav-links a.nav-cta { color: var(--accent); }
+.cta-section { text-align: center; }
+.cta-section h2 { font-family: 'DM Serif Display', serif; font-size: clamp(28px, 4vw, 40px); margin-bottom: 1rem; }
+.cta-section p { color: var(--muted); font-size: 15px; margin: 0 auto 2rem; max-width: 560px; }
 
 /* WRAPPER */
 .wrapper { max-width: 1100px; margin: 0 auto; }
@@ -144,7 +162,7 @@ nav {
 .p-links a:hover { opacity: 0.8; }
 
 /* SKILLS */
-.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.5px; background: var(--border); border: 1px solid var(--border); }
+.skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5px; background: var(--border); border: 1px solid var(--border); }
 .skill-group { background: var(--bg); padding: 2rem; }
 .skill-group-title { font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem; }
 .skill-item { font-size: 14px; padding: 6px 0; border-top: 1px solid var(--border); color: var(--text); }
@@ -193,7 +211,11 @@ footer {
   nav { padding: 1rem 1.25rem; }
   .nav-links { gap: 1rem; }
   .hero { padding: 7rem 1.25rem 3.5rem; }
-  .hero-inner { grid-template-columns: 1fr; gap: 2rem; }
+  .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+  .hero { padding: 7rem 1.25rem 3.5rem; }
+  .hero-right { min-width: 0; }
+  nav { padding: 1rem 1.25rem; }
+  .nav-links a:not(.nav-cta) { display: none; }
   .section { padding: 3.5rem 1.25rem; }
   .projects-grid { grid-template-columns: 1fr; }
   .project-card.full { grid-column: 1; }
@@ -211,6 +233,7 @@ footer {
     <a href="#projects">Projects</a>
     <a href="#skills">Skills</a>
     <a href="#about">About</a>
+    <a class="nav-cta" href="https://www.upwork.com/freelancers/~0137b86b42a8cd4a9f" target="_blank" rel="noopener">Hire me on Upwork</a>
   </div>
 </nav>
 
@@ -219,21 +242,23 @@ footer {
   <div class="hero-inner">
     <div>
       <h1 class="hero-title">Semret<br><em>Gebru</em></h1>
+      <p class="hero-role">GoHighLevel, n8n &amp; AI automation</p>
     </div>
     <div class="hero-right">
-      <p class="hero-desc">Computer Science graduate who builds web and mobile applications and tests them before they ship. I write automated and manual test suites, verify fixes, and check that data and access rules hold across each feature. Native Amharic speaker.</p>
+      <p class="hero-desc">I build automations that follow up with your leads for you: GoHighLevel workflows and pipelines, n8n and Make integrations, and AI assistants that answer customers by chat, email or phone. Every build is tested with real test leads before handover, and you get a recording and simple instructions so your team can run it without me.</p>
       <div class="hero-tags">
-        <span class="hero-tag">n8n &amp; AI Automation</span>
+        <span class="hero-tag">GoHighLevel</span>
+        <span class="hero-tag">n8n</span>
+        <span class="hero-tag">Make.com</span>
+        <span class="hero-tag">AI Agents</span>
+        <span class="hero-tag">Voice AI</span>
+        <span class="hero-tag">CRM Automation</span>
         <span class="hero-tag">Software QA</span>
-        <span class="hero-tag">Test Automation</span>
-        <span class="hero-tag">Manual Testing</span>
-        <span class="hero-tag">PHP / Laravel</span>
-        <span class="hero-tag">Flutter</span>
-        <span class="hero-tag">Addis Abeba, Ethiopia</span>
+        <span class="hero-tag">Addis Ababa, Ethiopia · UTC+3</span>
       </div>
-      <div class="hero-contact">
-        <a href="mailto:semrey14@gmail.com">semrey14@gmail.com</a>
-        <a href="tel:+251945215940">+251 945 215 940</a>
+      <div class="hero-cta">
+        <a class="btn-upwork" href="https://www.upwork.com/freelancers/~0137b86b42a8cd4a9f" target="_blank" rel="noopener">Hire me on Upwork →</a>
+        <a class="link-plain" href="#projects">See my projects</a>
       </div>
     </div>
   </div>
@@ -242,11 +267,217 @@ footer {
 <div class="wrapper">
 
   <div class="section" id="projects">
-    <div class="section-label">Selected projects</div>
+    <div class="section-label">Automation projects</div>
     <div class="projects-grid">
 
       <div class="project-card full">
-        <div class="p-num">01 — Full-stack & QA</div>
+        <div class="p-num">GoHighLevel · n8n · Claude</div>
+        <h2 class="p-title">AI Speed-to-Lead for GoHighLevel, with Deal Alerts</h2>
+        <p class="p-desc">A new lead from any form is scored by AI and lands in the right stage of a GoHighLevel pipeline within seconds, with tags, AI custom fields and a note. Hot leads get a call task and an instant alert. When staff move a deal to Booked or Won in GHL, a GHL workflow sends it back to n8n for an alert and a note on the contact. Built and tested on a real GHL sub-account for a demo dental clinic.</p>
+        <ul class="p-bullets">
+          <li>Claude scores each lead 1–10 with the clinic's rules, names the service and writes a one-line summary for staff</li>
+          <li>Contact upsert through the GHL API v2, so no duplicates: tags plus AI Score, AI Summary and AI Reply custom fields</li>
+          <li>Opportunity created in the matching stage: Hot - Call Now, Warm - Follow Up or Cold - Nurture</li>
+          <li>Hot leads: a GHL task due in 15 minutes and a Telegram alert</li>
+          <li>GHL workflow on Pipeline Stage Changed → n8n webhook → Telegram alert and a note written back in GHL</li>
+        </ul>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">GoHighLevel</span>
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">GHL API v2</span>
+          <span class="p-tag tag-ai">Webhooks</span>
+          <span class="p-tag tag-ai">Telegram</span>
+        </div>
+        <div class="p-links"><a href="https://github.com/semretgeb/n8n-automations/tree/main/13-ghl-speed-to-lead">Workflows and screenshots on GitHub</a></div>
+      </div>
+
+      <div class="project-card full">
+        <div class="p-num">Voice AI · ElevenLabs · n8n</div>
+        <h2 class="p-title">AI Voice Receptionist That Books Appointments</h2>
+        <p class="p-desc">Sara answers the phone for a demo dental clinic. She answers questions about hours, prices and the address, checks free times in Google Calendar, books an appointment after the caller confirms the details, and takes a message when she can't help. All the business logic lives in n8n, where it is easy to change.</p>
+        <ul class="p-bullets">
+          <li>Answers only from the clinic's real facts, never gives medical advice, and sends emergencies to the emergency number</li>
+          <li>Offers two or three free 30-minute slots from Google Calendar, inside opening hours</li>
+          <li>Checks the slot again before booking, so two callers can't get the same time, then saves the booking to Google Sheets</li>
+          <li>Messages go to a sheet and to the owner on Telegram, with a summary after every call</li>
+        </ul>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">ElevenLabs</span>
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Google Calendar</span>
+          <span class="p-tag tag-ai">Google Sheets</span>
+          <span class="p-tag tag-ai">Telegram</span>
+        </div>
+        <div class="p-links"><a href="https://github.com/semretgeb/n8n-automations/tree/main/12-ai-voice-receptionist">Workflow and agent setup on GitHub</a></div>
+      </div>
+
+      <div class="project-card full">
+        <div class="p-num">Chat AI · Live on this site</div>
+        <h2 class="p-title">AI Website Assistant with a Knowledge Base and Call Booking</h2>
+        <p class="p-desc">The chat bubble at the bottom right of this page. It answers visitors only from my own information (services, prices, projects) and hands questions it can't answer to me instead of guessing. On a client's site it also qualifies leads, books calls into their Google Calendar and alerts them on Telegram.</p>
+        <ul class="p-bullets">
+          <li>Retrieval from a Supabase vector database with Gemini embeddings, so answers come from the business's own documents</li>
+          <li>Claude agent with memory and four tools: knowledge base, calendar check, booking and owner alert</li>
+          <li>Books a call only after the visitor confirms the details</li>
+          <li>About $0.0006 per answered question</li>
+        </ul>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">Supabase</span>
+          <span class="p-tag tag-ai">RAG</span>
+          <span class="p-tag tag-ai">Google Calendar</span>
+          <span class="p-tag tag-ai">Telegram</span>
+        </div>
+        <div class="p-links"><a href="https://github.com/semretgeb/n8n-automations/tree/main/06-website-assistant">Workflows on GitHub</a></div>
+      </div>
+
+      <div class="project-card">
+        <div class="p-num">Lead response · n8n + Claude</div>
+        <h2 class="p-title">AI Real Estate Lead Responder</h2>
+        <p class="p-desc">When a buyer or seller fills in an agent's form, AI scores the lead, emails them a personal reply within seconds, saves them in a Notion CRM and alerts the agent on Telegram about hot and warm leads.</p>
+        <ul class="p-bullets">
+          <li>Scores 1–5 from timeline, financing, budget and message</li>
+          <li>Reply in the lead's language with one clear next step</li>
+          <li>Fair Housing rules and no invented listings or rates built into the prompt</li>
+        </ul>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">Gmail</span>
+          <span class="p-tag tag-ai">Notion</span>
+          <span class="p-tag tag-ai">Telegram</span>
+        </div>
+        <div class="p-links"><a href="https://github.com/semretgeb/n8n-automations/tree/main/10-real-estate-lead-responder">Workflow on GitHub</a></div>
+      </div>
+
+      <div class="project-card">
+        <div class="p-num">Lead generation · n8n + Claude</div>
+        <h2 class="p-title">AI Lead Finder with Personal Cold Email Lines</h2>
+        <p class="p-desc">Enter a business type, a city and your offer. The workflow finds matching businesses on the map, reads each website, and AI writes a personal first line for a cold email using only facts from that site. Leads land in a Google Sheet with a Telegram summary.</p>
+        <ul class="p-bullets">
+          <li>Free map data from OpenStreetMap, no API key needed</li>
+          <li>Every first line is checked against the website text, or marked "Check manually"</li>
+          <li>Used for a paying client to find real estate leads</li>
+        </ul>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">OpenStreetMap</span>
+          <span class="p-tag tag-ai">Google Sheets</span>
+        </div>
+        <div class="p-links"><a href="https://github.com/semretgeb/n8n-automations/tree/main/11-ai-lead-finder">Workflow on GitHub</a></div>
+      </div>
+
+      <div class="project-card">
+        <div class="p-num">Email · n8n + Claude</div>
+        <h2 class="p-title">AI Gmail Inbox Assistant</h2>
+        <p class="p-desc">Every new email is sorted and labelled by AI, and gets a reply draft when a real person is waiting. Leads and urgent emails trigger a Telegram alert, and an evening summary shows what came in. Nothing is sent automatically.</p>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">Gmail</span>
+          <span class="p-tag tag-ai">Telegram</span>
+        </div>
+        <div class="p-links"><a href="https://github.com/semretgeb/n8n-automations/tree/main/09-ai-inbox-assistant">Workflow on GitHub</a></div>
+      </div>
+
+      <div class="project-card">
+        <div class="p-num">Lead capture · n8n and Make.com</div>
+        <h2 class="p-title">AI Lead Capture and Scoring</h2>
+        <p class="p-desc">A prospect fills in a form, AI scores the lead from 1 to 5 with a reason and a suggested reply, and the lead reaches a CRM and the owner's phone with no manual entry. Built twice, in n8n and in Make.com.</p>
+        <ul class="p-bullets">
+          <li>Tally form to webhook, Claude score, reason and suggested reply</li>
+          <li>Notion CRM or Google Sheet row and an instant Telegram alert</li>
+          <li>About 5 cents a month for 300 leads</li>
+        </ul>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Make.com</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">Notion</span>
+          <span class="p-tag tag-ai">Telegram</span>
+        </div>
+        <div class="p-links"><a href="https://github.com/semretgeb/n8n-automations/tree/main/01-lead-capture-ai-scoring">n8n version</a><a href="https://github.com/semretgeb/n8n-automations/tree/main/07-lead-capture-make">Make.com version</a></div>
+      </div>
+
+      <div class="project-card">
+        <div class="p-num">Support · n8n + Claude</div>
+        <h2 class="p-title">AI Support Agent on Telegram</h2>
+        <p class="p-desc">A Telegram bot that answers customers 24/7 from a shop's own Google Sheet of products and FAQs, so it never invents prices or stock, and hands anything it can't answer to the owner.</p>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">Google Sheets</span>
+          <span class="p-tag tag-ai">Telegram</span>
+        </div>
+        <div class="p-links"><a href="https://youtu.be/0XWijngAmbA">Watch the demo</a><a href="https://github.com/semretgeb/n8n-automations/tree/main/02-ai-support-agent-telegram">Workflow on GitHub</a></div>
+      </div>
+
+      <div class="project-card">
+        <div class="p-num">Documents · n8n + Claude</div>
+        <h2 class="p-title">Receipt and Invoice Processing</h2>
+        <p class="p-desc">PDF receipts arriving in Gmail are read automatically. AI extracts vendor, date, invoice number, currency, tax, total and category into Google Sheets, and posts a summary to Slack. Fields not printed on the receipt are left empty, never guessed.</p>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">Gmail</span>
+          <span class="p-tag tag-ai">Google Sheets</span>
+          <span class="p-tag tag-ai">Slack</span>
+        </div>
+        <div class="p-links"><a href="https://www.loom.com/share/917972d9d74342f8a09829c4ca376c59">Watch the demo</a><a href="https://github.com/semretgeb/n8n-automations/tree/main/03-receipt-processing">Workflow on GitHub</a></div>
+      </div>
+
+      <div class="project-card">
+        <div class="p-num">Content · n8n + Claude</div>
+        <h2 class="p-title">LinkedIn Post Assistant Controlled from Telegram</h2>
+        <p class="p-desc">Every weekday a Telegram bot asks what I built. Claude turns my notes and a page of real facts into a LinkedIn post, I ask for changes in plain words, and one tap posts it and logs it in Notion.</p>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">Telegram</span>
+          <span class="p-tag tag-ai">LinkedIn</span>
+          <span class="p-tag tag-ai">Notion</span>
+        </div>
+        <div class="p-links"><a href="https://github.com/semretgeb/n8n-automations/tree/main/08-linkedin-assistant-telegram">Workflow on GitHub</a></div>
+      </div>
+
+      <div class="project-card">
+        <div class="p-num">Content · n8n + Claude</div>
+        <h2 class="p-title">Content Drafts with Human Approval</h2>
+        <p class="p-desc">Paste an article link and AI writes a summary, a LinkedIn post and an X post from it. Drafts wait in Notion for approval; approved posts arrive in Slack ready to publish, and nothing goes out twice.</p>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">Notion</span>
+          <span class="p-tag tag-ai">Slack</span>
+        </div>
+        <div class="p-links"><a href="https://youtu.be/5yoprVV5yOE">Watch the demo</a><a href="https://github.com/semretgeb/n8n-automations/tree/main/04-content-repurposing">Workflows on GitHub</a></div>
+      </div>
+
+      <div class="project-card full">
+        <div class="p-num">Reporting · n8n + Claude</div>
+        <h2 class="p-title">Morning Sales Report</h2>
+        <p class="p-desc">Every morning at 7:00 the workflow reads a shop's orders, calculates yesterday's revenue, top products and pending payments in code, and AI turns the numbers into a short briefing with one action for the day, sent by Telegram and email.</p>
+        <div class="p-tags">
+          <span class="p-tag tag-ai">n8n</span>
+          <span class="p-tag tag-ai">Claude</span>
+          <span class="p-tag tag-ai">Google Sheets</span>
+          <span class="p-tag tag-ai">Telegram</span>
+          <span class="p-tag tag-ai">Gmail</span>
+        </div>
+        <div class="p-links"><a href="https://youtu.be/ABhIhpixzJ8">Watch the demo</a><a href="https://github.com/semretgeb/n8n-automations/tree/main/05-morning-report">Workflow on GitHub</a></div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="section" id="software">
+    <div class="section-label">Software &amp; QA projects</div>
+    <div class="projects-grid">
+      <div class="project-card full">
+        <div class="p-num">Full-stack &amp; QA · Live product</div>
         <h2 class="p-title">ShopBot — Multi-shop Telegram Platform</h2>
         <p class="p-desc">A live platform that lets small shops run their storefront, products and orders inside Telegram. I built it and tested it end to end: onboarding, product management, customer ordering and an assistant that answers from each shop's own data.</p>
         <ul class="p-bullets">
@@ -267,28 +498,7 @@ footer {
       </div>
 
       <div class="project-card full">
-        <div class="p-num">02 — AI Automation · Live on this site</div>
-        <h2 class="p-title">AI Website Assistant with a Knowledge Base and Call Booking</h2>
-        <p class="p-desc">The chat bubble at the bottom right of this page. It answers visitors only from my own information (services, prices, projects), qualifies leads, books a 20-minute call in my Google Calendar and sends me a Telegram alert with the details. Questions it can't answer come to me instead of being guessed.</p>
-        <ul class="p-bullets">
-          <li>Retrieval from a Supabase vector database with Gemini embeddings, so answers come from my own documents</li>
-          <li>Claude agent with memory and four tools: knowledge base, calendar check, booking and owner alert</li>
-          <li>Books a call only after the visitor confirms the details</li>
-          <li>About $0.0006 per answered question</li>
-        </ul>
-        <div class="p-tags">
-          <span class="p-tag tag-ai">n8n</span>
-          <span class="p-tag tag-ai">Claude</span>
-          <span class="p-tag tag-ai">Supabase</span>
-          <span class="p-tag tag-ai">RAG</span>
-          <span class="p-tag tag-ai">Google Calendar</span>
-          <span class="p-tag tag-ai">Telegram</span>
-        </div>
-        <div class="p-links"><a href="https://github.com/semretgeb/n8n-automations/tree/main/06-website-assistant">Workflows on GitHub</a></div>
-      </div>
-
-      <div class="project-card full">
-        <div class="p-num">03 — Full-stack & Security · In progress</div>
+        <div class="p-num">Full-stack &amp; Security · Team project</div>
         <h2 class="p-title">HiLCoE — Hands-on Interactive Learning for Cybersecurity Operations and Education</h2>
         <p class="p-desc">A gamified cybersecurity learning platform for a school. Students solve challenges across four categories (Web Security, Cryptography, Digital Forensics and Network Security), and each challenge runs in its own isolated Docker environment. Built from scratch by a team of four.</p>
         <ul class="p-bullets">
@@ -305,102 +515,8 @@ footer {
         </div>
       </div>
 
-      <div class="project-card">
-        <div class="p-num">Automation · n8n + Claude</div>
-        <h2 class="p-title">AI Lead Capture and Scoring</h2>
-        <p class="p-desc">A prospect fills in a form, AI scores the lead from 1 to 5 with a reason and a suggested reply, and the lead reaches a Notion CRM and the owner's phone with no manual entry.</p>
-        <ul class="p-bullets">
-          <li>Tally form to n8n webhook</li>
-          <li>Claude lead score, reason and suggested reply</li>
-          <li>Row in a Notion CRM and an instant Telegram alert</li>
-          <li>About 5 cents a month for 300 leads</li>
-        </ul>
-        <div class="p-tags">
-          <span class="p-tag tag-ai">n8n</span>
-          <span class="p-tag tag-ai">Claude</span>
-          <span class="p-tag tag-ai">Notion</span>
-          <span class="p-tag tag-ai">Telegram</span>
-        </div>
-        <div class="p-links"><a href="https://github.com/semretgeb/n8n-automations/tree/main/01-lead-capture-ai-scoring">Workflow on GitHub</a></div>
-      </div>
-
-      <div class="project-card">
-        <div class="p-num">Automation · n8n + Claude</div>
-        <h2 class="p-title">AI Support Agent on Telegram</h2>
-        <p class="p-desc">A Telegram bot that answers customers 24/7 from a shop's own Google Sheet of products and FAQs, so it never invents prices or stock, and hands anything it can't answer to the owner.</p>
-        <ul class="p-bullets">
-          <li>Claude agent with conversation memory and two sheet tools</li>
-          <li>Owner alert on Telegram for questions it can't answer</li>
-          <li>Error workflow so failures are never silent</li>
-        </ul>
-        <div class="p-tags">
-          <span class="p-tag tag-ai">n8n</span>
-          <span class="p-tag tag-ai">Claude</span>
-          <span class="p-tag tag-ai">Google Sheets</span>
-          <span class="p-tag tag-ai">Telegram</span>
-        </div>
-        <div class="p-links"><a href="https://youtu.be/0XWijngAmbA">Watch the demo</a><a href="https://github.com/semretgeb/n8n-automations/tree/main/02-ai-support-agent-telegram">Workflow on GitHub</a></div>
-      </div>
-
-      <div class="project-card">
-        <div class="p-num">Automation · n8n + Claude</div>
-        <h2 class="p-title">Receipt and Invoice Processing</h2>
-        <p class="p-desc">PDF receipts arriving in Gmail are read automatically. AI extracts vendor, date, invoice number, currency, tax, total and category into Google Sheets, and posts a summary to Slack. Fields not printed on the receipt are left empty, never guessed.</p>
-        <div class="p-tags">
-          <span class="p-tag tag-ai">n8n</span>
-          <span class="p-tag tag-ai">Claude</span>
-          <span class="p-tag tag-ai">Gmail</span>
-          <span class="p-tag tag-ai">Google Sheets</span>
-          <span class="p-tag tag-ai">Slack</span>
-        </div>
-        <div class="p-links"><a href="https://www.loom.com/share/917972d9d74342f8a09829c4ca376c59">Watch the demo</a><a href="https://github.com/semretgeb/n8n-automations/tree/main/03-receipt-processing">Workflow on GitHub</a></div>
-      </div>
-
-      <div class="project-card">
-        <div class="p-num">Automation · n8n + Claude</div>
-        <h2 class="p-title">Content Drafts with Human Approval</h2>
-        <p class="p-desc">Paste an article link and AI writes a summary, a LinkedIn post and an X post from it. Drafts wait in Notion for approval; approved posts arrive in Slack ready to publish, and nothing goes out twice.</p>
-        <div class="p-tags">
-          <span class="p-tag tag-ai">n8n</span>
-          <span class="p-tag tag-ai">Claude</span>
-          <span class="p-tag tag-ai">Notion</span>
-          <span class="p-tag tag-ai">Slack</span>
-        </div>
-        <div class="p-links"><a href="https://youtu.be/5yoprVV5yOE">Watch the demo</a><a href="https://github.com/semretgeb/n8n-automations/tree/main/04-content-repurposing">Workflows on GitHub</a></div>
-      </div>
-
-      <div class="project-card">
-        <div class="p-num">Automation · n8n + Claude</div>
-        <h2 class="p-title">Morning Sales Report</h2>
-        <p class="p-desc">Every morning at 7:00 the workflow reads a shop's orders, calculates yesterday's revenue, top products and pending payments in code, and AI turns the numbers into a short briefing with one action for the day, sent by Telegram and email.</p>
-        <div class="p-tags">
-          <span class="p-tag tag-ai">n8n</span>
-          <span class="p-tag tag-ai">Claude</span>
-          <span class="p-tag tag-ai">Google Sheets</span>
-          <span class="p-tag tag-ai">Telegram</span>
-          <span class="p-tag tag-ai">Gmail</span>
-        </div>
-        <div class="p-links"><a href="https://youtu.be/ABhIhpixzJ8">Watch the demo</a><a href="https://github.com/semretgeb/n8n-automations/tree/main/05-morning-report">Workflow on GitHub</a></div>
-      </div>
-
-      <div class="project-card">
-        <div class="p-num">Automation · Built and tested</div>
-        <h2 class="p-title">Telegram-to-Notion Automation</h2>
-        <p class="p-desc">A workflow that connects Telegram messages to Notion and replies to them automatically.</p>
-        <ul class="p-bullets">
-          <li>Used Telegram messages as triggers</li>
-          <li>Connected Telegram with Notion</li>
-          <li>Automatically generated Telegram replies</li>
-        </ul>
-        <div class="p-tags">
-          <span class="p-tag tag-ai">n8n</span>
-          <span class="p-tag tag-ai">Telegram</span>
-          <span class="p-tag tag-ai">Notion</span>
-        </div>
-      </div>
-
       <div class="project-card full">
-        <div class="p-num">04 — Web Development</div>
+        <div class="p-num">Web development</div>
         <h2 class="p-title">Blog Platform — PHP / Laravel</h2>
         <p class="p-desc">A full-featured blog platform with complete content management, backend logic, and database integration.</p>
         <ul class="p-bullets">
@@ -416,7 +532,7 @@ footer {
       </div>
 
       <div class="project-card">
-        <div class="p-num">05 — Mobile</div>
+        <div class="p-num">Mobile</div>
         <h2 class="p-title">Sandwich Business App</h2>
         <p class="p-desc">Mobile app concept for managing menu display and customer orders for a small business.</p>
         <ul class="p-bullets">
@@ -431,7 +547,7 @@ footer {
       </div>
 
       <div class="project-card">
-        <div class="p-num">06 — Systems</div>
+        <div class="p-num">Systems</div>
         <h2 class="p-title">8086 Assembly Program</h2>
         <p class="p-desc">Low-level program developed in 8086 assembly with full project defence.</p>
         <ul class="p-bullets">
@@ -443,13 +559,28 @@ footer {
           <span class="p-tag tag-sys">Low-level</span>
         </div>
       </div>
-
     </div>
   </div>
 
   <div class="section" id="skills">
     <div class="section-label">Skills & tools</div>
     <div class="skills-grid">
+      <div class="skill-group">
+        <div class="skill-group-title">Automation & CRM</div>
+        <div class="skill-item">GoHighLevel workflows, pipelines, snapshots</div>
+        <div class="skill-item">n8n (self-hosted and cloud)</div>
+        <div class="skill-item">Make.com and Zapier</div>
+        <div class="skill-item">Webhooks and REST APIs</div>
+        <div class="skill-item">Google Workspace, Notion, Airtable, Slack, Telegram</div>
+      </div>
+      <div class="skill-group">
+        <div class="skill-group-title">AI</div>
+        <div class="skill-item">Claude, OpenAI and Gemini models</div>
+        <div class="skill-item">AI agents with tools and memory</div>
+        <div class="skill-item">RAG knowledge bases (Supabase)</div>
+        <div class="skill-item">ElevenLabs voice agents</div>
+        <div class="skill-item">Lead scoring and reply drafting</div>
+      </div>
       <div class="skill-group">
         <div class="skill-group-title">Testing & QA</div>
         <div class="skill-item">Test case design</div>
@@ -488,15 +619,15 @@ footer {
     <div class="section-label">About</div>
     <div class="about-grid">
       <div class="about-text">
-        <p>I recently graduated with a BSc in Computer Science from HiLCoE School of Computer Science in Addis Abeba, Ethiopia (2022–2026). I build web and mobile applications, and I care most about whether they work correctly before users see them.</p>
-        <p>Testing is a large part of my work. My recent projects, including ShopBot, have automated test suites, manual checklists for the workflows people actually use, and a rule that nothing deploys with failing tests. I look for the cases that break: wrong data, missing permissions, and features that work alone but fail together.</p>
+        <p>I recently graduated with a BSc in Computer Science from HiLCoE School of Computer Science in Addis Ababa, Ethiopia (2022–2026). I build automations for small businesses: GoHighLevel workflows and pipelines, n8n and Make integrations, and AI assistants that answer customers by chat, email or phone.</p>
+        <p>I bring a tester's habits to every build. I start by asking the questions that decide the scope, run test leads through every step before handover, add error alerts so a workflow never fails silently, and hand over a recording with simple instructions. My software projects, including ShopBot, have automated test suites and a rule that nothing deploys with failing tests.</p>
         <p>My technical background spans from high-level web frameworks like Laravel down to low-level assembly programming, which gives me a broad understanding of how software systems work at every layer. As a native Amharic speaker with advanced English, I also work on AI data and annotation projects, particularly ones that improve models for underrepresented languages.</p>
       </div>
       <div>
         <div class="stat-grid" style="margin-bottom: 1.5px;">
           <div class="stat-box">
-            <div class="stat-num">3+</div>
-            <div class="stat-label">Projects completed</div>
+            <div class="stat-num">14</div>
+            <div class="stat-label">Automation projects built</div>
           </div>
           <div class="stat-box">
             <div class="stat-num">51</div>
@@ -532,11 +663,17 @@ footer {
     </div>
   </div>
 
+  <div class="section cta-section" id="hire">
+    <h2>Have a lead follow-up or automation project?</h2>
+    <p>Tell me what's slowing your team down. I'll tell you what I'd build, how long it takes and what it costs, with a fixed price agreed before I start.</p>
+    <a class="btn-upwork" href="https://www.upwork.com/freelancers/~0137b86b42a8cd4a9f" target="_blank" rel="noopener">Hire me on Upwork →</a>
+  </div>
+
 </div>
 
 <footer>
   <span class="footer-name">Semret Gebru</span>
-  <span class="footer-note">semrey14@gmail.com · Addis Abeba, Ethiopia</span>
+  <span class="footer-note">Addis Ababa, Ethiopia · <a href="https://www.upwork.com/freelancers/~0137b86b42a8cd4a9f" target="_blank" rel="noopener" style="color:inherit">Available on Upwork</a></span>
 </footer>
 
 <!-- Website assistant: n8n chat widget (n8n + Claude + Supabase knowledge base) -->
@@ -568,7 +705,7 @@ footer {
   }
   #assistant-offline a { color: #7cc8f5; }
 </style>
-<div id="assistant-offline">My website assistant is offline right now. You can reach me on <a href="https://www.upwork.com/freelancers/~0137b86b42a8cd4a9f">Upwork</a> or by email.</div>
+<div id="assistant-offline">My website assistant is offline right now. You can reach me on <a href="https://www.upwork.com/freelancers/~0137b86b42a8cd4a9f">Upwork</a>.</div>
 <script type="module">
   import { createChat } from 'https://cdn.jsdelivr.net/npm/@n8n/chat@1.46.0/dist/chat.bundle.es.js';
   const WEBHOOK = 'https://intromissible-arlean-ungrateful.ngrok-free.dev/webhook/1e55c2af-3a25-426b-aef6-e5d6fbf24671/chat';
@@ -595,12 +732,12 @@ footer {
       loadPreviousSession: false,
       initialMessages: [
         "Hi! I'm Semret's assistant. 👋",
-        'Ask me about services, prices or past projects, or book a free 20-minute call.',
+        'Ask me about my services, prices or past projects.',
       ],
       i18n: {
         en: {
           title: 'Chat with Semret\'s assistant',
-          subtitle: 'Answers about services, prices and projects. Books calls too.',
+          subtitle: 'Answers about services, prices and projects.',
           footer: '',
           getStarted: 'New conversation',
           inputPlaceholder: 'Type your question…',
