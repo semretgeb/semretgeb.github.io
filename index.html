@@ -65,6 +65,7 @@ nav {
   width: 100%;
   max-width: 1100px;
 }
+.hero-photo { display: block; width: 140px; height: 140px; border-radius: 50%; object-fit: cover; margin-bottom: 2rem; border: 2px solid var(--accent); }
 .hero-title {
   font-family: 'DM Serif Display', serif;
   font-size: clamp(54px, 7vw, 90px);
@@ -214,6 +215,7 @@ footer {
   .hero-inner { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .hero { padding: 7rem 1.25rem 3.5rem; }
   .hero-right { min-width: 0; }
+  .hero-photo { width: 110px; height: 110px; margin-bottom: 1.5rem; }
   nav { padding: 1rem 1.25rem; }
   .nav-links a:not(.nav-cta) { display: none; }
   .section { padding: 3.5rem 1.25rem; }
@@ -241,6 +243,7 @@ footer {
   <div class="dot-grid"></div>
   <div class="hero-inner">
     <div>
+      <img class="hero-photo" src="img/semret.jpg" alt="Semret Gebru" width="140" height="140">
       <h1 class="hero-title">Semret<br><em>Gebru</em></h1>
       <p class="hero-role">GoHighLevel, n8n &amp; AI automation</p>
     </div>
